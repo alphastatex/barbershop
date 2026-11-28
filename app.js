@@ -195,9 +195,11 @@ if (window.Telegram && window.Telegram.WebApp) {
     nameInput.readOnly = true;
   }
 
-  tg.MainButton.setText('ЗАПИСАТЬСЯ НА СТРИЖКУ');
-  tg.MainButton.setTextColor('#ffffff');
-  tg.MainButton.setColor('#ff0000');
+  tg.MainButton.setParams({
+    text: 'ЗАПИСАТЬСЯ НА СТРИЖКУ',
+    color: '#ff0000',
+    text_color: '#ffffff'
+  });
   tg.MainButton.hide();
 
   tg.MainButton.onClick(() => {
