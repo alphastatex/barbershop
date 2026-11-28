@@ -48,7 +48,7 @@
 
 ### 🔧 Обход блокировки SDK
 
-Так как домен `telegram.org` в РФ часто недоступен, мы **не используем CDN Telegram**. Файл `telegram-web-app.js` установлен локально через npm (`@twa-dev/sdk`) и подключен в `index.html` как локальный скрипт. Это гарантирует, что Mini App загрузится и получит валидный `initData` даже при жестких блокировках.
+Так как домен `telegram.org` в РФ часто недоступен, мы **не используем CDN Telegram**. Файл `telegram-web-apps.js` установлен локально через npm (`@twa-dev/sdk`) и подключён в `index.html` как локальный скрипт. Это гарантирует, что Mini App загрузится и получит валидный `initData` даже при жестких блокировках.
 
 ---
 
@@ -110,7 +110,7 @@ barbershop/
 ├── index.html              # Разметка (подключение локального SDK и GSAP)
 ├── styles.css              # Стили (брутализм, Bento, пружины)
 ├── app.js                  # Логика фронтенда + Telegram Mini App + GSAP
-├── telegram-web-app.js     # Локальная копия SDK Telegram (обход блокировок)
+├── telegram-web-apps.js    # Локальная копия SDK Telegram (обход блокировок)
 ├── utils.js                # Чистые функции (маска телефона)
 ├── utils.test.js           # Юнит-тесты
 ├── types.d.ts              # Типы для Telegram Web App SDK и GSAP
