@@ -27,3 +27,7 @@ config.js
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Общие команды и агенты _ai (junction)
+.kilo/command/
+.kilo/agent/
